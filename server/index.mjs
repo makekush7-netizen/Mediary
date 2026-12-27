@@ -71,7 +71,9 @@ const server=http.createServer(async(req,res)=>{
   const root=path.resolve(p.startsWith('/avatars/')?'public':'dist');const target=path.resolve(root,'.'+decodeURIComponent(p==='/'?'/index.html':p));
   if(target.startsWith(root+path.sep)&&fs.existsSync(target)&&fs.statSync(target).isFile()){
    const mime={'.html':'text/html; charset=utf-8','.js':'application/javascript','.css':'text/css','.png':'image/png','.vrm':'model/gltf-binary','.fbx':'application/octet-stream','.woff2':'font/woff2','.ttf':'font/ttf'}[path.extname(target)]||'application/octet-stream';
-   res.writeHead(200,{'Content-Type':mime,'Content-Length':fs.statSync(target).size});return req.method==='HEAD'?res.end():fs.createReadStream(target).pipe(res);
+   // Revalidate HTML on each visit so a new deploy never points at an obsolete bundle.
+   const cache=p.startsWith('/assets/')?'public, max-age=31536000, immutable':'no-cache, must-revalidate';
+   res.writeHead(200,{'Cache-Control':cache,'Content-Type':mime,'Content-Length':fs.statSync(target).size});return req.method==='HEAD'?res.end():fs.createReadStream(target).pipe(res);
   }
  }
  json(res,404,{error:'Not found'});
