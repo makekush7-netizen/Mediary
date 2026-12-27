@@ -1,0 +1,26 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+public/avatars/*.vrm
+public/avatars/*.fbx
+
+data/
+reference.png
+# Private handoff, local release material and credentials
+HANDOFF.md
+STATUS.md
+AGENTS.md
+docs/upstream/
+docs/*.png
+docs/*Handoff*
+docs/STARTER_README.md
+*.zip
+*.tar.gz
+*.pem
+*.key
+*.pfx
+*.local

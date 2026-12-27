@@ -1,0 +1,45 @@
+{
+  "commit": "2daf6d20c6cdf8eff16b981b265e8d01371eed4d",
+  "assets": [
+    {
+      "file": "AvatarSample_I.vrm",
+      "sha": "40e575c5721e2747450a7acea75b06f20978990d",
+      "size": 13591812
+    },
+    {
+      "file": "Hip Hop Dancing.fbx",
+      "sha": "ee279f2fa593fceb091f1f3599f30e980956a79b",
+      "size": 550640
+    },
+    {
+      "file": "Idle (3).fbx",
+      "sha": "bd49a46c0d302a593dce3a194becc80ae00b3e80",
+      "size": 1641008
+    },
+    {
+      "file": "Jumping Jacks.fbx",
+      "sha": "272b48c9d615fae3d0bd78c1a9aa4258111597f6",
+      "size": 383584
+    },
+    {
+      "file": "Standard Idle.fbx",
+      "sha": "90dab530823a806826a344d8e38401fe7c0a044c",
+      "size": 655456
+    },
+    {
+      "file": "Talking (1).fbx",
+      "sha": "5b8b7c2bc4f6454669ba304414faaf948bd7e1e7",
+      "size": 1137456
+    },
+    {
+      "file": "Victory.fbx",
+      "sha": "1d20a958540f28e85bcab241959d328bcc8c3b1f",
+      "size": 983600
+    },
+    {
+      "file": "malecharacter.vrm",
+      "sha": "cf1459c477c0e9a49cc468441983d631ab46ba1e",
+      "size": 13841264
+    }
+  ]
+}
